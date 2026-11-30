@@ -247,6 +247,12 @@ troublesome_hash = {
     "long": "the quick brown fox jumps over the lazy dog before doing a "
         "somersault",
 }
+#: Okay
+mapping = {
+    'key':  # the value continues on the next line
+        1 if condition
+        else 0,
+}
 #:
 
 
